@@ -1,0 +1,143 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.bg-blue{
+    background-color: aqua;
+}
+
+.txt-white{
+    color: aliceblue;
+}
+
+.mb50{
+    margin-bottom: 50px;
+}
+
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.w-30{
+    width: 30%;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+.txt-align{
+    text-align: center;
+}
+
+.carre{
+    border: 4px solid blueviolet;
+    height: 100px;
+    width: 100px;
+}
+
+.rempli {
+      background-color: orange;
+    }
+
+.align-center{
+    justify-content: center;
+}
+
+.mgt200{margin-top: 200px}
+
+
+/*--------------------------------------PROFIL UTILISATEUR----------------------------------*/
+
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+.large60{
+    width: 60%;
+}
+.large45{
+    width: 45%;
+}
+.large30{
+    width: 30%;
+}
+.large5{
+    width: 5%;
+}
+.align-center{
+    align-items: center;
+}
+
+.mgt20{
+    margin-top: 20px;
+}
+
+.gap12{
+    gap: 12px;
+}
+
+.gap33{
+    gap: 33px;
+}
+
+.card{
+    background-color: gray;
+    color: white;
+    border-radius: 15px;
+    padding: 12px;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.br15{
+    border-radius: 15px;
+}
+
+.ml55{
+    margin-left: 55px;
+}
+
+.bdr{
+    border: solid #6FCF97 1.5px;
+}
+
+.bg-creme{
+    background-color: #FFF6DE
+}
+
+.btn-black{
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+
+}
+
+.black{
+    color: black;
+}
+
+header{
+    padding: 15px 28px;
+}
+
+.no-line{
+    text-decoration: none;
+}
+
+.bg-hero{
+    background-image: url(téléchargement\ \(10\).jpg);
+    height: 800hv;
+}
